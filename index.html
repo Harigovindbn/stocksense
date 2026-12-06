@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StockSense: demand forecasting and reorder planner</title>
+  <meta name="description" content="Upload your sales history and get a weekly demand forecast, reorder points and order quantities per product. Runs entirely in your browser." />
+  <link rel="stylesheet" href="web/styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <div>
+        <h1>StockSense</h1>
+        <p class="tagline">Demand forecasting and reorder planning for small retailers. Runs in your browser; your files never leave this tab.</p>
+      </div>
+      <nav class="top-links">
+        <a href="https://github.com/Harigovindbn/stocksense#how-accurate-is-it">How accurate is it?</a>
+        <a href="https://github.com/Harigovindbn/stocksense">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card" id="data-card">
+      <div class="card-head">
+        <h2>1. Your data</h2>
+        <span class="muted" id="data-source">Loading sample store…</span>
+      </div>
+      <div class="data-grid">
+        <div class="field">
+          <label for="sales-file">Sales history <span class="muted">(CSV or Excel: date, sku, units)</span></label>
+          <input type="file" id="sales-file" accept=".csv,.txt,.xlsx,.xls" />
+        </div>
+        <div class="field">
+          <label for="products-file">Product settings <span class="muted">(optional: on_hand, lead_time_days, unit_cost, case_pack)</span></label>
+          <input type="file" id="products-file" accept=".csv,.txt,.xlsx,.xls" />
+        </div>
+        <div class="field small">
+          <label for="service">Service level target</label>
+          <select id="service">
+            <option value="0.9">90%</option>
+            <option value="0.95" selected>95%</option>
+            <option value="0.975">97.5%</option>
+            <option value="0.99">99%</option>
+          </select>
+        </div>
+        <div class="field small">
+          <label for="lead">Default lead time (days)</label>
+          <input type="number" id="lead" value="14" min="1" max="180" />
+        </div>
+        <div class="field small">
+          <label for="overstock">Overstock above (weeks of cover)</label>
+          <input type="number" id="overstock" value="16" min="2" max="104" />
+        </div>
+      </div>
+      <div class="data-actions">
+        <button type="button" class="btn ghost" id="sample-btn">Reload sample store</button>
+        <a class="link" href="data/sample_sales.csv" download>Sample sales CSV</a>
+        <a class="link" href="data/sample_products.csv" download>Sample product CSV</a>
+      </div>
+      <ul class="warnings" id="warnings"></ul>
+    </section>
+
+    <section class="kpis" id="kpis" aria-live="polite"></section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>2. Reorder plan for this week</h2>
+        <div class="head-actions">
+          <button type="button" class="btn" id="export-xlsx">Export to Excel</button>
+          <button type="button" class="btn ghost" id="export-csv">CSV</button>
+        </div>
+      </div>
+      <div class="filters">
+        <div class="chips" id="chips" role="tablist"></div>
+        <input type="search" id="search" placeholder="Search product or SKU" aria-label="Search products" />
+      </div>
+      <div class="table-scroll">
+        <table class="plan" id="plan-table">
+          <thead>
+            <tr>
+              <th>Status</th>
+              <th>Product</th>
+              <th class="num">Order now</th>
+              <th class="num">On hand</th>
+              <th class="num">Forecast / week</th>
+              <th class="num">Weeks of cover</th>
+              <th class="num">Lead time (d)</th>
+              <th class="num">Reorder point</th>
+              <th class="num">Safety stock</th>
+              <th class="num">Order value</th>
+              <th>Model</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="muted note">Order now = units to bring stock up to the target (forecast over lead time + one week, plus safety stock), rounded up to whole cases. Click a row for the forecast chart.</p>
+    </section>
+
+    <section class="card" id="detail-card">
+      <div class="card-head">
+        <h2 id="detail-title">3. Product detail</h2>
+        <span class="muted" id="detail-sub"></span>
+      </div>
+      <div class="detail-grid">
+        <div>
+          <div id="chart" class="chart"></div>
+          <div class="legend">
+            <span><i class="sw sw-actual"></i>Actual weekly sales</span>
+            <span><i class="sw sw-back"></i>Backtest: 1-week-ahead forecast</span>
+            <span><i class="sw sw-fc"></i>Next 12 weeks</span>
+            <span><i class="sw sw-band"></i>Typical range (80%)</span>
+          </div>
+        </div>
+        <div class="explain" id="explain"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>4. How good are the forecasts on this data?</h2>
+        <span class="muted" id="bt-status">Running backtest…</span>
+      </div>
+      <p class="muted">Walk-forward backtest on your file: for each of the last 26 weeks, every model is fitted only on the weeks before it and forecasts 1 to 4 weeks ahead. Lower WAPE is better. The naive forecast ("same as last week") is the benchmark to beat.</p>
+      <div class="table-scroll">
+        <table class="bt" id="bt-table">
+          <thead>
+            <tr><th>Model</th><th class="num">WAPE</th><th class="num">MAPE</th><th class="num">Bias</th><th class="num">Beats naive on</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="sim" id="sim"></div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Built by <a href="https://www.linkedin.com/in/harigovind-balan-nair-7b99b0373">Harigovind B Nair</a> with Claude as a coding partner · MIT licence · Sample data is synthetic.</p>
+  </footer>
+
+  <script type="module" src="web/app.js"></script>
+</body>
+</html>
