@@ -1,0 +1,41 @@
+sku,product_name,category,on_hand,on_order,lead_time_days,unit_cost,case_pack
+PH-101,Paracetamol 500 mg x 24,Medicines,159,0,7,6.50,20
+PH-102,Ibuprofen 400 mg x 20,Medicines,173,0,7,9.00,20
+PH-103,Cold and flu sachets x 10,Medicines,37,0,14,18.00,12
+PH-104,Cough syrup 100 ml,Medicines,76,0,14,16.50,12
+PH-105,Antihistamine x 10,Medicines,80,0,14,21.00,10
+PH-106,Antacid tablets x 24,Medicines,83,0,14,12.00,12
+PH-107,Oral rehydration salts x 10,Medicines,75,0,21,14.00,20
+PH-108,Vitamin D3 1000 IU,Supplements,137,0,21,29.00,12
+PH-109,Multivitamin x 30,Supplements,120,0,21,45.00,6
+PH-110,Omega-3 x 60,Supplements,64,0,28,55.00,6
+PH-111,Zinc + vitamin C effervescent,Supplements,69,0,21,19.00,12
+PH-112,Melatonin gummies,Supplements,14,0,21,39.00,6
+PC-201,Sunscreen SPF50 body 200 ml,Skin care,69,0,28,48.00,6
+PC-202,Moisturiser 400 ml,Skin care,95,0,21,26.00,6
+PC-203,Lip balm,Skin care,707,0,21,8.00,24
+PC-204,Face wash 150 ml,Skin care,62,0,21,22.00,12
+PC-205,Vitamin C serum 30 ml,Skin care,58,0,28,62.00,6
+PC-206,Hand cream 75 ml,Skin care,91,0,21,15.00,12
+PC-207,After-sun gel,Skin care,18,0,28,24.00,6
+HY-301,Shampoo 400 ml,Hygiene,171,0,14,17.00,12
+HY-302,Conditioner 400 ml,Hygiene,92,0,14,17.00,12
+HY-303,Deodorant spray,Hygiene,130,0,14,13.00,12
+HY-304,Toothbrush soft x 2,Hygiene,91,0,21,9.50,12
+HY-305,Mouthwash 500 ml,Hygiene,65,0,14,16.00,6
+HY-306,Hand sanitiser 500 ml,Hygiene,159,0,14,11.00,12
+HY-307,Cotton buds x 200,Hygiene,58,0,21,6.00,24
+HY-308,Razor cartridges x 4,Hygiene,29,0,21,42.00,6
+BB-401,Baby diapers size 4 x 60,Baby,47,0,10,58.00,3
+BB-402,Baby wipes x 72,Baby,136,0,10,9.00,12
+BB-403,Infant formula stage 1,Baby,59,0,14,75.00,6
+BB-404,Nappy rash cream,Baby,55,0,21,23.00,12
+FA-501,Elastic bandage 7.5 cm,First aid,42,0,28,12.00,12
+FA-502,Plasters x 40,First aid,61,0,21,11.00,24
+FA-503,Digital thermometer,First aid,28,0,35,35.00,6
+FA-504,Antiseptic liquid 250 ml,First aid,33,0,21,14.00,12
+FA-505,Blood pressure monitor,Devices,25,0,42,140.00,1
+FA-506,Face masks x 50,First aid,60,0,21,15.00,20
+NW-601,Electrolyte drink powder,Supplements,30,0,14,27.00,12
+NW-602,Collagen powder 300 g,Supplements,43,0,28,85.00,6
+NW-603,Blue-light glasses,Devices,36,0,35,49.00,6

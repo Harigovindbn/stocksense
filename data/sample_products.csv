@@ -1,0 +1,31 @@
+sku,product_name,category,on_hand,on_order,lead_time_days,unit_cost,case_pack
+GR-1001,Basmati rice 5 kg,Staples,205,0,14,38.50,4
+GR-1002,Sunflower oil 1.8 L,Staples,56,0,14,14.25,6
+GR-1003,White sugar 2 kg,Staples,95,0,10,8.75,10
+GR-1004,Plain flour 2 kg,Staples,81,0,10,6.50,10
+GR-1005,Red lentils 1 kg,Staples,498,0,21,7.25,12
+DA-2001,Fresh milk 2 L,Dairy,117,0,3,9.50,6
+DA-2002,Laban 1 L,Dairy,31,0,3,4.25,12
+DA-2003,Greek yoghurt 500 g,Dairy,78,0,5,7.00,6
+DA-2004,Oat milk 1 L,Dairy,156,0,14,11.50,6
+DA-2005,Processed cheese slices,Dairy,203,0,7,8.25,12
+BV-3001,Water 1.5 L x 6,Beverages,289,0,5,6.00,4
+BV-3002,Fruit cordial 710 ml,Beverages,48,0,21,9.00,12
+BV-3003,Orange juice 1 L,Beverages,78,0,4,7.50,6
+BV-3004,Cola 330 ml x 6,Beverages,187,0,7,10.50,4
+BV-3005,Energy drink 250 ml,Beverages,200,0,7,4.75,24
+BV-3006,Arabic coffee 250 g,Beverages,60,0,21,18.00,12
+SN-4001,Medjool dates 1 kg,Snacks,255,0,28,32.00,6
+SN-4002,Potato crisps family pack,Snacks,196,0,7,5.50,12
+SN-4003,Chocolate bar 4-pack,Snacks,110,0,14,7.00,24
+SN-4004,Mixed nuts 500 g,Snacks,59,0,21,24.00,6
+SN-4005,Ice cream tub 1 L,Frozen,87,0,7,12.00,6
+HH-5001,Dishwashing liquid 1 L,Household,100,0,14,6.25,12
+HH-5002,Laundry detergent 3 kg,Household,36,0,21,29.00,4
+HH-5003,Tissue box 5-pack,Household,404,0,14,11.00,8
+HH-5004,Aluminium foil roll,Household,27,0,21,8.50,12
+HH-5005,Bug spray 400 ml,Household,17,0,21,13.50,12
+PC-6001,Sunscreen SPF50,Personal care,33,0,28,34.00,6
+PC-6002,Toothpaste 100 ml,Personal care,79,0,14,6.00,12
+ST-7001,A4 notebook 5-pack,Stationery,34,0,35,15.00,10
+NP-8001,Protein snack bar,Snacks,57,0,14,6.75,12
