@@ -1,0 +1,666 @@
+{
+  "products": 30,
+  "weeks": 152,
+  "settings": {
+    "testWeeks": 26,
+    "horizon": 8,
+    "scoreHorizon": 4,
+    "minTrain": 26,
+    "serviceLevel": 0.95,
+    "reviewWeeks": 1
+  },
+  "models": {
+    "naive": {
+      "wape": 0.2235,
+      "mape": 0.4053,
+      "bias": 0.0113,
+      "pairs": 2940,
+      "skusBetterThanNaive": 0
+    },
+    "seasonal_naive": {
+      "wape": 0.2087,
+      "mape": 0.378,
+      "bias": -0.0301,
+      "pairs": 2940,
+      "skusBetterThanNaive": 16
+    },
+    "moving_avg_8": {
+      "wape": 0.1986,
+      "mape": 0.3653,
+      "bias": 0.0205,
+      "pairs": 2940,
+      "skusBetterThanNaive": 27
+    },
+    "ses": {
+      "wape": 0.185,
+      "mape": 0.3548,
+      "bias": 0.0186,
+      "pairs": 2940,
+      "skusBetterThanNaive": 29
+    },
+    "holt_damped": {
+      "wape": 0.1904,
+      "mape": 0.3561,
+      "bias": 0.0142,
+      "pairs": 2940,
+      "skusBetterThanNaive": 29
+    },
+    "seasonal": {
+      "wape": 0.1562,
+      "mape": 0.2954,
+      "bias": 0.0066,
+      "pairs": 2940,
+      "skusBetterThanNaive": 30
+    },
+    "croston_sba": {
+      "wape": 0.1888,
+      "mape": 0.3403,
+      "bias": -0.0242,
+      "pairs": 2940,
+      "skusBetterThanNaive": 25
+    },
+    "auto": {
+      "wape": 0.1671,
+      "mape": 0.3021,
+      "bias": 0.0105,
+      "pairs": 2940,
+      "skusBetterThanNaive": 30
+    }
+  },
+  "chosenModels": {
+    "seasonal": 448,
+    "moving_avg_8": 100,
+    "ses": 164,
+    "holt_damped": 68
+  },
+  "simulation": {
+    "stocksense": {
+      "fillRate": 0.99,
+      "stockoutWeekShare": 0.0399,
+      "avgWeeksOfCover": 0.82,
+      "avgStockValue": 15094.48,
+      "unitsDemanded": 40856,
+      "unitsLost": 409
+    },
+    "rule_of_thumb": {
+      "fillRate": 0.9872,
+      "stockoutWeekShare": 0.0876,
+      "avgWeeksOfCover": 1.909,
+      "avgStockValue": 26327.45,
+      "unitsDemanded": 40856,
+      "unitsLost": 524
+    }
+  },
+  "perSku": [
+    {
+      "sku": "BV-3001",
+      "name": "Water 1.5 L x 6",
+      "historyWeeks": 152,
+      "autoWape": 0.0918,
+      "naiveWape": 0.1665,
+      "autoBias": 0.0023,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9928,
+          "avgOnHand": 76.58
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 500.27
+        }
+      }
+    },
+    {
+      "sku": "BV-3002",
+      "name": "Fruit cordial 710 ml",
+      "historyWeeks": 152,
+      "autoWape": 0.2485,
+      "naiveWape": 0.3394,
+      "autoBias": 0.0645,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 60.42
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9139,
+          "avgOnHand": 8.65
+        }
+      }
+    },
+    {
+      "sku": "BV-3003",
+      "name": "Orange juice 1 L",
+      "historyWeeks": 152,
+      "autoWape": 0.2186,
+      "naiveWape": 0.2822,
+      "autoBias": 0.0377,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 57.38
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 137.69
+        }
+      }
+    },
+    {
+      "sku": "BV-3004",
+      "name": "Cola 330 ml x 6",
+      "historyWeeks": 152,
+      "autoWape": 0.3211,
+      "naiveWape": 0.4518,
+      "autoBias": -0.0214,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9251,
+          "avgOnHand": 98.96
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9598,
+          "avgOnHand": 195.73
+        }
+      }
+    },
+    {
+      "sku": "BV-3005",
+      "name": "Energy drink 250 ml",
+      "historyWeeks": 152,
+      "autoWape": 0.1728,
+      "naiveWape": 0.1834,
+      "autoBias": -0.0744,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.984,
+          "avgOnHand": 30.85
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 125.92
+        }
+      }
+    },
+    {
+      "sku": "BV-3006",
+      "name": "Arabic coffee 250 g",
+      "historyWeeks": 152,
+      "autoWape": 0.3115,
+      "naiveWape": 0.4289,
+      "autoBias": -0.0715,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 23.46
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8947,
+          "avgOnHand": 10.12
+        }
+      }
+    },
+    {
+      "sku": "DA-2001",
+      "name": "Fresh milk 2 L",
+      "historyWeeks": 152,
+      "autoWape": 0.0915,
+      "naiveWape": 0.1107,
+      "autoBias": 0.0294,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9972,
+          "avgOnHand": 81.38
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 572.46
+        }
+      }
+    },
+    {
+      "sku": "DA-2002",
+      "name": "Laban 1 L",
+      "historyWeeks": 152,
+      "autoWape": 0.0686,
+      "naiveWape": 0.1264,
+      "autoBias": 0.0067,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.997,
+          "avgOnHand": 59
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 296.77
+        }
+      }
+    },
+    {
+      "sku": "DA-2003",
+      "name": "Greek yoghurt 500 g",
+      "historyWeeks": 152,
+      "autoWape": 0.1561,
+      "naiveWape": 0.1876,
+      "autoBias": -0.0334,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9843,
+          "avgOnHand": 33.46
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 179.31
+        }
+      }
+    },
+    {
+      "sku": "DA-2004",
+      "name": "Oat milk 1 L",
+      "historyWeeks": 152,
+      "autoWape": 0.1928,
+      "naiveWape": 0.2557,
+      "autoBias": -0.0788,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9822,
+          "avgOnHand": 39.65
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9904,
+          "avgOnHand": 50.96
+        }
+      }
+    },
+    {
+      "sku": "DA-2005",
+      "name": "Processed cheese slices",
+      "historyWeeks": 152,
+      "autoWape": 0.1968,
+      "naiveWape": 0.2239,
+      "autoBias": 0.0032,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 28.42
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 64.42
+        }
+      }
+    },
+    {
+      "sku": "GR-1001",
+      "name": "Basmati rice 5 kg",
+      "historyWeeks": 152,
+      "autoWape": 0.1627,
+      "naiveWape": 0.1794,
+      "autoBias": 0.0257,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9988,
+          "avgOnHand": 47.19
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 73.96
+        }
+      }
+    },
+    {
+      "sku": "GR-1002",
+      "name": "Sunflower oil 1.8 L",
+      "historyWeeks": 152,
+      "autoWape": 0.1294,
+      "naiveWape": 0.1673,
+      "autoBias": -0.006,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 35.77
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 56.54
+        }
+      }
+    },
+    {
+      "sku": "GR-1003",
+      "name": "White sugar 2 kg",
+      "historyWeeks": 152,
+      "autoWape": 0.2081,
+      "naiveWape": 0.2834,
+      "autoBias": 0.0163,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9979,
+          "avgOnHand": 37.38
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9873,
+          "avgOnHand": 46.92
+        }
+      }
+    },
+    {
+      "sku": "GR-1004",
+      "name": "Plain flour 2 kg",
+      "historyWeeks": 152,
+      "autoWape": 0.1973,
+      "naiveWape": 0.2909,
+      "autoBias": 0.0501,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 33.77
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 36.46
+        }
+      }
+    },
+    {
+      "sku": "GR-1005",
+      "name": "Red lentils 1 kg",
+      "historyWeeks": 152,
+      "autoWape": 0.1684,
+      "naiveWape": 0.2279,
+      "autoBias": 0.0303,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9983,
+          "avgOnHand": 35.04
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9319,
+          "avgOnHand": 16.54
+        }
+      }
+    },
+    {
+      "sku": "HH-5001",
+      "name": "Dishwashing liquid 1 L",
+      "historyWeeks": 152,
+      "autoWape": 0.2271,
+      "naiveWape": 0.2689,
+      "autoBias": 0.1003,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 38.88
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 40.73
+        }
+      }
+    },
+    {
+      "sku": "HH-5002",
+      "name": "Laundry detergent 3 kg",
+      "historyWeeks": 152,
+      "autoWape": 0.3343,
+      "naiveWape": 0.3842,
+      "autoBias": 0.1578,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 37.19
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.873,
+          "avgOnHand": 8.81
+        }
+      }
+    },
+    {
+      "sku": "HH-5003",
+      "name": "Tissue box 5-pack",
+      "historyWeeks": 152,
+      "autoWape": 0.248,
+      "naiveWape": 0.3916,
+      "autoBias": 0.0455,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9906,
+          "avgOnHand": 27.77
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9812,
+          "avgOnHand": 26.5
+        }
+      }
+    },
+    {
+      "sku": "HH-5004",
+      "name": "Aluminium foil roll",
+      "historyWeeks": 152,
+      "autoWape": 0.4423,
+      "naiveWape": 0.5707,
+      "autoBias": 0.072,
+      "lastChosen": "holt_damped",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 15.54
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8879,
+          "avgOnHand": 9.04
+        }
+      }
+    },
+    {
+      "sku": "HH-5005",
+      "name": "Bug spray 400 ml",
+      "historyWeeks": 152,
+      "autoWape": 0.3766,
+      "naiveWape": 0.5213,
+      "autoBias": -0.1241,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 16.08
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8685,
+          "avgOnHand": 14.42
+        }
+      }
+    },
+    {
+      "sku": "NP-8001",
+      "name": "Protein snack bar",
+      "historyWeeks": 65,
+      "autoWape": 0.2117,
+      "naiveWape": 0.2367,
+      "autoBias": 0.059,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 46.04
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 62.65
+        }
+      }
+    },
+    {
+      "sku": "PC-6001",
+      "name": "Sunscreen SPF50",
+      "historyWeeks": 152,
+      "autoWape": 0.4626,
+      "naiveWape": 0.5621,
+      "autoBias": 0.125,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9524,
+          "avgOnHand": 23.77
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.7798,
+          "avgOnHand": 6.85
+        }
+      }
+    },
+    {
+      "sku": "PC-6002",
+      "name": "Toothpaste 100 ml",
+      "historyWeeks": 152,
+      "autoWape": 0.1881,
+      "naiveWape": 0.2266,
+      "autoBias": 0.0043,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 26.12
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 25.19
+        }
+      }
+    },
+    {
+      "sku": "SN-4001",
+      "name": "Medjool dates 1 kg",
+      "historyWeeks": 152,
+      "autoWape": 0.3141,
+      "naiveWape": 0.4846,
+      "autoBias": 0.0479,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9863,
+          "avgOnHand": 54.15
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.7671,
+          "avgOnHand": 9.69
+        }
+      }
+    },
+    {
+      "sku": "SN-4002",
+      "name": "Potato crisps family pack",
+      "historyWeeks": 152,
+      "autoWape": 0.2953,
+      "naiveWape": 0.3696,
+      "autoBias": 0.1183,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9968,
+          "avgOnHand": 110.35
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 195.88
+        }
+      }
+    },
+    {
+      "sku": "SN-4003",
+      "name": "Chocolate bar 4-pack",
+      "historyWeeks": 152,
+      "autoWape": 0.1951,
+      "naiveWape": 0.2271,
+      "autoBias": 0.0211,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9921,
+          "avgOnHand": 46.46
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 63.69
+        }
+      }
+    },
+    {
+      "sku": "SN-4004",
+      "name": "Mixed nuts 500 g",
+      "historyWeeks": 152,
+      "autoWape": 0.2744,
+      "naiveWape": 0.3826,
+      "autoBias": -0.0652,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9842,
+          "avgOnHand": 17.96
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8517,
+          "avgOnHand": 10.85
+        }
+      }
+    },
+    {
+      "sku": "SN-4005",
+      "name": "Ice cream tub 1 L",
+      "historyWeeks": 152,
+      "autoWape": 0.1847,
+      "naiveWape": 0.2558,
+      "autoBias": -0.038,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9848,
+          "avgOnHand": 34.54
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 124.92
+        }
+      }
+    },
+    {
+      "sku": "ST-7001",
+      "name": "A4 notebook 5-pack",
+      "historyWeeks": 152,
+      "autoWape": 0.7674,
+      "naiveWape": 1.0557,
+      "autoBias": -0.468,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.8794,
+          "avgOnHand": 14.31
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.3404,
+          "avgOnHand": 27.62
+        }
+      }
+    }
+  ]
+}

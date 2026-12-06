@@ -1,0 +1,112 @@
+{
+  "worseThanNaive": [
+    "PH-110 Omega-3 x 60"
+  ],
+  "worstWape": [
+    {
+      "sku": "FA-505",
+      "name": "Blood pressure monitor",
+      "autoWape": 0.9144,
+      "naiveWape": 1.3253,
+      "bias": 0.1752,
+      "model": "croston_sba"
+    },
+    {
+      "sku": "FA-506",
+      "name": "Face masks x 50",
+      "autoWape": 0.8353,
+      "naiveWape": 0.8804,
+      "bias": 0.3677,
+      "model": "holt_damped"
+    },
+    {
+      "sku": "PC-207",
+      "name": "After-sun gel",
+      "autoWape": 0.635,
+      "naiveWape": 0.8973,
+      "bias": -0.3414,
+      "model": "seasonal"
+    },
+    {
+      "sku": "FA-503",
+      "name": "Digital thermometer",
+      "autoWape": 0.6288,
+      "naiveWape": 0.7535,
+      "bias": 0.0481,
+      "model": "seasonal"
+    },
+    {
+      "sku": "NW-603",
+      "name": "Blue-light glasses",
+      "autoWape": 0.6028,
+      "naiveWape": 0.7523,
+      "bias": -0.086,
+      "model": "ses"
+    },
+    {
+      "sku": "BB-404",
+      "name": "Nappy rash cream",
+      "autoWape": 0.4932,
+      "naiveWape": 0.6959,
+      "bias": -0.0683,
+      "model": "ses"
+    },
+    {
+      "sku": "FA-501",
+      "name": "Elastic bandage 7.5 cm",
+      "autoWape": 0.4614,
+      "naiveWape": 0.6263,
+      "bias": -0.0358,
+      "model": "ses"
+    },
+    {
+      "sku": "FA-504",
+      "name": "Antiseptic liquid 250 ml",
+      "autoWape": 0.4538,
+      "naiveWape": 0.6197,
+      "bias": 0.1254,
+      "model": "ses"
+    }
+  ],
+  "lowestFill": [
+    {
+      "sku": "PC-207",
+      "name": "After-sun gel",
+      "ssFill": 0.6095,
+      "rtFill": 0.5524
+    },
+    {
+      "sku": "BB-404",
+      "name": "Nappy rash cream",
+      "ssFill": 0.9139,
+      "rtFill": 0.7219
+    },
+    {
+      "sku": "BB-401",
+      "name": "Baby diapers size 4 x 60",
+      "ssFill": 0.9312,
+      "rtFill": 0.9071
+    },
+    {
+      "sku": "HY-302",
+      "name": "Conditioner 400 ml",
+      "ssFill": 0.9403,
+      "rtFill": 0.8998
+    },
+    {
+      "sku": "PC-205",
+      "name": "Vitamin C serum 30 ml",
+      "ssFill": 0.9583,
+      "rtFill": 0.7172
+    },
+    {
+      "sku": "NW-603",
+      "name": "Blue-light glasses",
+      "ssFill": 0.9643,
+      "rtFill": 0.75
+    }
+  ],
+  "notBacktested": [],
+  "withinTargetFill": 36,
+  "products": 40
+}

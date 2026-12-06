@@ -1,0 +1,858 @@
+{
+  "ranAt": "2026-12-06T08:39:54.378Z",
+  "products": 40,
+  "weeks": 142,
+  "settings": {
+    "testWeeks": 26,
+    "horizon": 8,
+    "scoreHorizon": 4,
+    "minTrain": 26,
+    "serviceLevel": 0.95,
+    "reviewWeeks": 1
+  },
+  "models": {
+    "naive": {
+      "wape": 0.34,
+      "mape": 0.4958,
+      "bias": 0.007,
+      "pairs": 3860,
+      "skusBetterThanNaive": 0
+    },
+    "seasonal_naive": {
+      "wape": 0.359,
+      "mape": 0.5008,
+      "bias": -0.0405,
+      "pairs": 3860,
+      "skusBetterThanNaive": 19
+    },
+    "moving_avg_8": {
+      "wape": 0.2841,
+      "mape": 0.4182,
+      "bias": 0.0133,
+      "pairs": 3860,
+      "skusBetterThanNaive": 37
+    },
+    "ses": {
+      "wape": 0.266,
+      "mape": 0.3958,
+      "bias": 0.0077,
+      "pairs": 3860,
+      "skusBetterThanNaive": 39
+    },
+    "holt_damped": {
+      "wape": 0.2721,
+      "mape": 0.4094,
+      "bias": 0.0076,
+      "pairs": 3860,
+      "skusBetterThanNaive": 38
+    },
+    "seasonal": {
+      "wape": 0.2754,
+      "mape": 0.4042,
+      "bias": 0.0119,
+      "pairs": 3860,
+      "skusBetterThanNaive": 35
+    },
+    "croston_sba": {
+      "wape": 0.2795,
+      "mape": 0.3943,
+      "bias": -0.0243,
+      "pairs": 3860,
+      "skusBetterThanNaive": 33
+    },
+    "auto": {
+      "wape": 0.2603,
+      "mape": 0.376,
+      "bias": -0.0035,
+      "pairs": 3860,
+      "skusBetterThanNaive": 39
+    }
+  },
+  "chosenModels": {
+    "ses": 424,
+    "holt_damped": 79,
+    "seasonal": 364,
+    "moving_avg_8": 139,
+    "croston_sba": 19
+  },
+  "simulation": {
+    "stocksense": {
+      "fillRate": 0.9834,
+      "stockoutWeekShare": 0.0362,
+      "avgWeeksOfCover": 1.467,
+      "avgStockValue": 40876.16,
+      "unitsDemanded": 27973,
+      "unitsLost": 465
+    },
+    "rule_of_thumb": {
+      "fillRate": 0.9282,
+      "stockoutWeekShare": 0.17,
+      "avgWeeksOfCover": 1.32,
+      "avgStockValue": 30413.95,
+      "unitsDemanded": 27973,
+      "unitsLost": 2008
+    }
+  },
+  "perSku": [
+    {
+      "sku": "BB-401",
+      "name": "Baby diapers size 4 x 60",
+      "historyWeeks": 142,
+      "autoWape": 0.2593,
+      "naiveWape": 0.3375,
+      "autoBias": 0.0001,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9312,
+          "avgOnHand": 74.08
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9071,
+          "avgOnHand": 76.15
+        }
+      }
+    },
+    {
+      "sku": "BB-402",
+      "name": "Baby wipes x 72",
+      "historyWeeks": 142,
+      "autoWape": 0.2291,
+      "naiveWape": 0.289,
+      "autoBias": 0.0328,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 62.88
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9871,
+          "avgOnHand": 85.27
+        }
+      }
+    },
+    {
+      "sku": "BB-403",
+      "name": "Infant formula stage 1",
+      "historyWeeks": 142,
+      "autoWape": 0.1749,
+      "naiveWape": 0.2345,
+      "autoBias": -0.0351,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 26.58
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 36.96
+        }
+      }
+    },
+    {
+      "sku": "BB-404",
+      "name": "Nappy rash cream",
+      "historyWeeks": 141,
+      "autoWape": 0.4932,
+      "naiveWape": 0.6959,
+      "autoBias": -0.0683,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9139,
+          "avgOnHand": 16.73
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.7219,
+          "avgOnHand": 11.31
+        }
+      }
+    },
+    {
+      "sku": "FA-501",
+      "name": "Elastic bandage 7.5 cm",
+      "historyWeeks": 142,
+      "autoWape": 0.4614,
+      "naiveWape": 0.6263,
+      "autoBias": -0.0358,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9737,
+          "avgOnHand": 12.15
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8158,
+          "avgOnHand": 7.62
+        }
+      }
+    },
+    {
+      "sku": "FA-502",
+      "name": "Plasters x 40",
+      "historyWeeks": 142,
+      "autoWape": 0.3419,
+      "naiveWape": 0.4819,
+      "autoBias": 0.0329,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9973,
+          "avgOnHand": 36.5
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8928,
+          "avgOnHand": 20.81
+        }
+      }
+    },
+    {
+      "sku": "FA-503",
+      "name": "Digital thermometer",
+      "historyWeeks": 142,
+      "autoWape": 0.6288,
+      "naiveWape": 0.7535,
+      "autoBias": 0.0481,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 14
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.7436,
+          "avgOnHand": 3.19
+        }
+      }
+    },
+    {
+      "sku": "FA-504",
+      "name": "Antiseptic liquid 250 ml",
+      "historyWeeks": 142,
+      "autoWape": 0.4538,
+      "naiveWape": 0.6197,
+      "autoBias": 0.1254,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 23.81
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.933,
+          "avgOnHand": 13.35
+        }
+      }
+    },
+    {
+      "sku": "FA-505",
+      "name": "Blood pressure monitor",
+      "historyWeeks": 141,
+      "autoWape": 0.9144,
+      "naiveWape": 1.3253,
+      "autoBias": 0.1752,
+      "lastChosen": "croston_sba",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 7.92
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.7826,
+          "avgOnHand": 1.54
+        }
+      }
+    },
+    {
+      "sku": "FA-506",
+      "name": "Face masks x 50",
+      "historyWeeks": 142,
+      "autoWape": 0.8353,
+      "naiveWape": 0.8804,
+      "autoBias": 0.3677,
+      "lastChosen": "holt_damped",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 62.77
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8692,
+          "avgOnHand": 40.62
+        }
+      }
+    },
+    {
+      "sku": "HY-301",
+      "name": "Shampoo 400 ml",
+      "historyWeeks": 142,
+      "autoWape": 0.3537,
+      "naiveWape": 0.4202,
+      "autoBias": 0.0458,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9753,
+          "avgOnHand": 120.04
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9258,
+          "avgOnHand": 103
+        }
+      }
+    },
+    {
+      "sku": "HY-302",
+      "name": "Conditioner 400 ml",
+      "historyWeeks": 142,
+      "autoWape": 0.4074,
+      "naiveWape": 0.6262,
+      "autoBias": -0.0983,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9403,
+          "avgOnHand": 57.46
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8998,
+          "avgOnHand": 64.46
+        }
+      }
+    },
+    {
+      "sku": "HY-303",
+      "name": "Deodorant spray",
+      "historyWeeks": 142,
+      "autoWape": 0.1641,
+      "naiveWape": 0.2728,
+      "autoBias": -0.0506,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9902,
+          "avgOnHand": 58.88
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9902,
+          "avgOnHand": 114.58
+        }
+      }
+    },
+    {
+      "sku": "HY-304",
+      "name": "Toothbrush soft x 2",
+      "historyWeeks": 142,
+      "autoWape": 0.259,
+      "naiveWape": 0.337,
+      "autoBias": -0.0177,
+      "lastChosen": "holt_damped",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 37.5
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8995,
+          "avgOnHand": 16.46
+        }
+      }
+    },
+    {
+      "sku": "HY-305",
+      "name": "Mouthwash 500 ml",
+      "historyWeeks": 142,
+      "autoWape": 0.2134,
+      "naiveWape": 0.2831,
+      "autoBias": 0.0092,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9866,
+          "avgOnHand": 24.27
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9866,
+          "avgOnHand": 35.81
+        }
+      }
+    },
+    {
+      "sku": "HY-306",
+      "name": "Hand sanitiser 500 ml",
+      "historyWeeks": 142,
+      "autoWape": 0.3461,
+      "naiveWape": 0.4895,
+      "autoBias": 0.1266,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 30.88
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9735,
+          "avgOnHand": 23.15
+        }
+      }
+    },
+    {
+      "sku": "HY-307",
+      "name": "Cotton buds x 200",
+      "historyWeeks": 142,
+      "autoWape": 0.2403,
+      "naiveWape": 0.3518,
+      "autoBias": -0.013,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9956,
+          "avgOnHand": 32.19
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9422,
+          "avgOnHand": 19.62
+        }
+      }
+    },
+    {
+      "sku": "HY-308",
+      "name": "Razor cartridges x 4",
+      "historyWeeks": 142,
+      "autoWape": 0.3952,
+      "naiveWape": 0.4664,
+      "autoBias": 0.0739,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 30.31
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.7877,
+          "avgOnHand": 17.46
+        }
+      }
+    },
+    {
+      "sku": "NW-601",
+      "name": "Electrolyte drink powder",
+      "historyWeeks": 38,
+      "autoWape": 0.2281,
+      "naiveWape": 0.3327,
+      "autoBias": 0.0833,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 41.33
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 40.33
+        }
+      }
+    },
+    {
+      "sku": "NW-602",
+      "name": "Collagen powder 300 g",
+      "historyWeeks": 59,
+      "autoWape": 0.2787,
+      "naiveWape": 0.3996,
+      "autoBias": 0.0746,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 31.65
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8282,
+          "avgOnHand": 11.15
+        }
+      }
+    },
+    {
+      "sku": "NW-603",
+      "name": "Blue-light glasses",
+      "historyWeeks": 74,
+      "autoWape": 0.6028,
+      "naiveWape": 0.7523,
+      "autoBias": -0.086,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9643,
+          "avgOnHand": 11.31
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.75,
+          "avgOnHand": 4.23
+        }
+      }
+    },
+    {
+      "sku": "PC-201",
+      "name": "Sunscreen SPF50 body 200 ml",
+      "historyWeeks": 142,
+      "autoWape": 0.2313,
+      "naiveWape": 0.2964,
+      "autoBias": 0.0156,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9887,
+          "avgOnHand": 75.62
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8057,
+          "avgOnHand": 52.81
+        }
+      }
+    },
+    {
+      "sku": "PC-202",
+      "name": "Moisturiser 400 ml",
+      "historyWeeks": 142,
+      "autoWape": 0.2245,
+      "naiveWape": 0.3311,
+      "autoBias": 0.0196,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 44.5
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8969,
+          "avgOnHand": 15.88
+        }
+      }
+    },
+    {
+      "sku": "PC-203",
+      "name": "Lip balm",
+      "historyWeeks": 142,
+      "autoWape": 0.2498,
+      "naiveWape": 0.2866,
+      "autoBias": -0.056,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 57.15
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9083,
+          "avgOnHand": 28
+        }
+      }
+    },
+    {
+      "sku": "PC-204",
+      "name": "Face wash 150 ml",
+      "historyWeeks": 142,
+      "autoWape": 0.2333,
+      "naiveWape": 0.3105,
+      "autoBias": -0.0543,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9707,
+          "avgOnHand": 46.5
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8971,
+          "avgOnHand": 27.31
+        }
+      }
+    },
+    {
+      "sku": "PC-205",
+      "name": "Vitamin C serum 30 ml",
+      "historyWeeks": 142,
+      "autoWape": 0.2881,
+      "naiveWape": 0.3845,
+      "autoBias": -0.1182,
+      "lastChosen": "holt_damped",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9583,
+          "avgOnHand": 35.73
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.7172,
+          "avgOnHand": 11.42
+        }
+      }
+    },
+    {
+      "sku": "PC-206",
+      "name": "Hand cream 75 ml",
+      "historyWeeks": 142,
+      "autoWape": 0.3312,
+      "naiveWape": 0.447,
+      "autoBias": -0.0189,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 40.31
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8627,
+          "avgOnHand": 14.62
+        }
+      }
+    },
+    {
+      "sku": "PC-207",
+      "name": "After-sun gel",
+      "historyWeeks": 142,
+      "autoWape": 0.635,
+      "naiveWape": 0.8973,
+      "autoBias": -0.3414,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.6095,
+          "avgOnHand": 13.92
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.5524,
+          "avgOnHand": 10.58
+        }
+      }
+    },
+    {
+      "sku": "PH-101",
+      "name": "Paracetamol 500 mg x 24",
+      "historyWeeks": 142,
+      "autoWape": 0.1834,
+      "naiveWape": 0.2248,
+      "autoBias": -0.0054,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 76.04
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 198.35
+        }
+      }
+    },
+    {
+      "sku": "PH-102",
+      "name": "Ibuprofen 400 mg x 20",
+      "historyWeeks": 142,
+      "autoWape": 0.227,
+      "naiveWape": 0.2894,
+      "autoBias": -0.0085,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9785,
+          "avgOnHand": 42.88
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 107.62
+        }
+      }
+    },
+    {
+      "sku": "PH-103",
+      "name": "Cold and flu sachets x 10",
+      "historyWeeks": 142,
+      "autoWape": 0.3327,
+      "naiveWape": 0.4338,
+      "autoBias": 0.1682,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9941,
+          "avgOnHand": 32.58
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9233,
+          "avgOnHand": 17.73
+        }
+      }
+    },
+    {
+      "sku": "PH-104",
+      "name": "Cough syrup 100 ml",
+      "historyWeeks": 142,
+      "autoWape": 0.281,
+      "naiveWape": 0.4033,
+      "autoBias": 0.0441,
+      "lastChosen": "seasonal",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 33.38
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9947,
+          "avgOnHand": 19
+        }
+      }
+    },
+    {
+      "sku": "PH-105",
+      "name": "Antihistamine x 10",
+      "historyWeeks": 142,
+      "autoWape": 0.1944,
+      "naiveWape": 0.2022,
+      "autoBias": -0.0139,
+      "lastChosen": "holt_damped",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9888,
+          "avgOnHand": 32.65
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 48.42
+        }
+      }
+    },
+    {
+      "sku": "PH-106",
+      "name": "Antacid tablets x 24",
+      "historyWeeks": 142,
+      "autoWape": 0.2273,
+      "naiveWape": 0.2964,
+      "autoBias": 0.0122,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 41.62
+        },
+        "rule_of_thumb": {
+          "fillRate": 1,
+          "avgOnHand": 37.92
+        }
+      }
+    },
+    {
+      "sku": "PH-107",
+      "name": "Oral rehydration salts x 10",
+      "historyWeeks": 142,
+      "autoWape": 0.3568,
+      "naiveWape": 0.4226,
+      "autoBias": 0.0238,
+      "lastChosen": "holt_damped",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9924,
+          "avgOnHand": 39.12
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9508,
+          "avgOnHand": 25.15
+        }
+      }
+    },
+    {
+      "sku": "PH-108",
+      "name": "Vitamin D3 1000 IU",
+      "historyWeeks": 142,
+      "autoWape": 0.2126,
+      "naiveWape": 0.2721,
+      "autoBias": -0.0404,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9793,
+          "avgOnHand": 58.15
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8938,
+          "avgOnHand": 29.27
+        }
+      }
+    },
+    {
+      "sku": "PH-109",
+      "name": "Multivitamin x 30",
+      "historyWeeks": 142,
+      "autoWape": 0.2394,
+      "naiveWape": 0.3191,
+      "autoBias": 0.0449,
+      "lastChosen": "ses",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9814,
+          "avgOnHand": 24.08
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.931,
+          "avgOnHand": 11.27
+        }
+      }
+    },
+    {
+      "sku": "PH-110",
+      "name": "Omega-3 x 60",
+      "historyWeeks": 142,
+      "autoWape": 0.4271,
+      "naiveWape": 0.3478,
+      "autoBias": 0.1548,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 36.81
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.8056,
+          "avgOnHand": 10.19
+        }
+      }
+    },
+    {
+      "sku": "PH-111",
+      "name": "Zinc + vitamin C effervescent",
+      "historyWeeks": 142,
+      "autoWape": 0.2731,
+      "naiveWape": 0.3566,
+      "autoBias": -0.0752,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 0.9649,
+          "avgOnHand": 33.88
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.854,
+          "avgOnHand": 19.69
+        }
+      }
+    },
+    {
+      "sku": "PH-112",
+      "name": "Melatonin gummies",
+      "historyWeeks": 51,
+      "autoWape": 0.2929,
+      "naiveWape": 0.3958,
+      "autoBias": 0.0068,
+      "lastChosen": "moving_avg_8",
+      "sim": {
+        "stocksense": {
+          "fillRate": 1,
+          "avgOnHand": 23.36
+        },
+        "rule_of_thumb": {
+          "fillRate": 0.9149,
+          "avgOnHand": 9.72
+        }
+      }
+    }
+  ]
+}

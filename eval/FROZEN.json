@@ -1,0 +1,17 @@
+{
+  "frozenAt": "2026-12-06T08:39:02.406Z",
+  "note": "Engine and dev data frozen before the held-out set was written. tests/frozen.test.mjs checks these hashes.",
+  "sha256": {
+    "src/csv.js": "34bb0a1f068d596adfb37538874c73710b39a27bfbd2e93e696f572a6f04a63d",
+    "src/data.js": "ca452ac9785f16ca7c868ffed2671be5226cf880dc97412dd459963c653eedd2",
+    "src/dates.js": "6f73ab7450cd922235eb132d25cbe53a02f89dbae5db545ee6c511f99b66fd23",
+    "src/engine.js": "68c977c9fb938d9a7043785062c3e7fe2425f7f4fc20afe8faab6d471657f078",
+    "src/forecast.js": "d20ff1241e79f17339368979ef3d62c902f2d04ae39be24b907bc4e65c195344",
+    "src/inventory.js": "9127fb23d51c9d1fa919a11eb0d1515b0dcdcfc4fc0913234bb421b7521df375",
+    "src/models.js": "2c6ef661ea66806b8f81b302332ad4778fb54dccb7d4f5493261281833adaeb0",
+    "src/simulate.js": "4ea91137e209a55d8083ea741001bad800a271f8b191949706e495a745142320",
+    "scripts/eval_lib.mjs": "80e521844a5a62df374f31a2bc222c6da4e8770a9f246fa539a1dff85e88bc48",
+    "data/sample_sales.csv": "9023a4d65274c8935b5ea8a37a8f99918e280b78f1c778cd38cacabf38efa1b0",
+    "data/sample_products.csv": "343f83601eb0d9573da29a23e792ee83f3df50c24acd4d3e7fd3544833a738f9"
+  }
+}
