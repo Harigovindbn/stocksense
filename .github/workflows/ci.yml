@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ["22"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Tests (engine maths, no look-ahead, frozen engine, results reproduce)
+        run: npm test
+      - name: Datasets rebuild byte for byte
+        run: |
+          node scripts/make_sample.mjs
+          node scripts/make_holdout.mjs
+          git diff --exit-code data/
+      - name: Evaluate (dev and held-out)
+        run: |
+          node scripts/evaluate.mjs dev
+          node scripts/evaluate.mjs holdout
+          git diff --exit-code eval/
